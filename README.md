@@ -1,6 +1,6 @@
 ## Проекты
 
-Каждый проект выложен рабочим: с тестами, CI, релизом и (где есть браузерная часть) живой демо-страницей. Релизы содержат контрольные суммы и подтверждение происхождения сборки (`gh attestation verify`).
+Каждый проект в первой таблице выложен рабочим: с тестами, CI, релизом и (где есть браузерная часть) живой демо-страницей. Релизы содержат контрольные суммы и подтверждение происхождения сборки (`gh attestation verify`).
 
 | Проект | Что это | Стек | Демо |
 |---|---|---|---|
@@ -30,8 +30,46 @@
 | [photo-recovery](https://github.com/Oleg4311/photo-recovery) | Восстановление удалённых фото из образов дисков | Python | — |
 | [ai-media-telegram-bot](https://github.com/Oleg4311/ai-media-telegram-bot) | Telegram-бот для генерации изображений и видео | NestJS, PostgreSQL, Redis | — |
 
+## Хакатоны
+
+Командные и личные хакатонные прототипы. После хакатонов доведены до порядка: исправления, тесты, CI, описания; ограничения каждого честно перечислены в его README. Вклад участников виден в истории коммитов.
+
+| Проект | Хакатон и что это | Стек | Демо |
+|---|---|---|---|
+| [AEProject](https://github.com/Oleg4311/aeternum-tenderhack-samara) | **TenderHack Самара 2025, призовое место**; был капитаном команды. Помощник по закупкам на естественном языке; данные обезличены | Python, FastAPI, React | — |
+| [PriceHunt](https://github.com/Oleg4311/pricehunt) | Tender Hack Санкт-Петербург 2026. Сравнение цен из открытых источников; демо на вымышленных данных | FastAPI, React | — |
+| [ShelfVision](https://github.com/Oleg4311/shelfvision) | Lenta Tech Life Hack. Распознавание ценников на видео полок и выгрузка в CSV и XLSX; веса модели в репозиторий не входят | React, FastAPI, YOLO11, OCR | [открыть](https://kamarello-hack.vercel.app) |
+| [Проверка автомобилей](https://github.com/Oleg4311/car-damage-check) | Хакатон, июнь 2025. Поиск деталей и повреждений по фото; без весов модели работает демо на ручной разметке | FastAPI, PyTorch, React | — |
+| [Проверка котировочных сессий](https://github.com/Oleg4311/quotation-session-check) | Хакатон, ноябрь 2024. Разбор страницы Портала поставщиков и передача данных в сервис проверок | NestJS, React | — |
+
+## Ранние, учебные и тестовые проекты
+
+Работы 2023 года и более поздние небольшие приложения и тестовые задания.
+
+| Проект | Что это | Стек | Демо |
+|---|---|---|---|
+| [SkyWindow](https://github.com/Oleg4311/skywindow) | Погода и веб-камеры 19 городов | React, TypeScript, NestJS | [открыть](https://skywindow.onrender.com/) |
+| [Поиск автозапчастей](https://github.com/Oleg4311/favorit-parts-react-redux) | Тестовое задание: двухэтапный поиск по артикулу с прокси и демо-режимом | React, Redux Toolkit, Express | — |
+| [Система обучения](https://github.com/Oleg4311/learning-management-system) | Командный учебный проект: чаты, голосования, лекции, расписание | Express, PostgreSQL, React | — |
+| [Запись к врачу](https://github.com/Oleg4311/doctor-appointment-api) | REST API записи на приём с напоминаниями | Express, TypeScript, MongoDB | — |
+| [Страны и валюты](https://github.com/Oleg4311/geo-currency-api) | REST API справочника ISO 4217 со Swagger | NestJS, MongoDB | — |
+| [Видеосвязь](https://github.com/Oleg4311/quickvcs-mediasoup) | Демонстрационная конференция с SFU | WebRTC, mediasoup, React | — |
+| [Sigma-Pi сеть](https://github.com/Oleg4311/sigma-pi-neural-network) | Эксперимент по классификации 3D-фигур | Python, PyTorch | — |
+| [График z-score](https://github.com/Oleg4311/recharts-zscore-chart) | Выделение выбросов на графике | Next.js, Recharts | [открыть](https://recharts-zscore-chart.vercel.app) |
+| [Конвертер валют](https://github.com/Oleg4311/currency-converter) | Курсы, график, конвертер и игрушечный кошелёк | React, TypeScript, Redux | — |
+| [Каталог Star Wars](https://github.com/Oleg4311/star-wars-catalog) | Персонажи из SWAPI с пагинацией | React, Redux | — |
+| [Поиск репозиториев](https://github.com/Oleg4311/github-repo-search) | Клиент GitHub GraphQL API | React, TypeScript, Apollo | — |
+| [Форма реквизитов](https://github.com/Oleg4311/dadata-company-form) | Подсказки DaData для компаний и ИП | JavaScript | [открыть](https://oleg4311.github.io/dadata-company-form/) |
+| [Карточка товара](https://github.com/Oleg4311/product-card) | Галерея и счётчик корзины | JavaScript | [открыть](https://oleg4311.github.io/product-card/) |
+| [Оценка звёздами](https://github.com/Oleg4311/star-rating-widget) | Виджет оценки с комментарием | JavaScript | [открыть](https://oleg4311.github.io/star-rating-widget/) |
+| [Фильтр матрицы](https://github.com/Oleg4311/matrix-filter-react) | Матрица чисел с фильтром по знаку | React | — |
+| [Анализ матрицы](https://github.com/Oleg4311/matrix-inspector) | Консольная утилита | Node.js | — |
+| [Таблица пользователей](https://github.com/Oleg4311/vue-user-table) | Таблица с формой добавления | Vue 2 | — |
+
 ---
 
 ## Projects (English)
 
 Production-minded side projects in TypeScript, Go, Rust and Python — each with tests, CI, a release with checksums and build provenance, and a live demo where there is a browser part. Highlights: a linter for agent instruction files (AGENTS.md, CLAUDE.md) that checks them against the real repository, a regex engine written from scratch in Rust (Pike VM, differentially tested against the `regex` crate), a PostgreSQL migration rehearsal tool that measures real locks and queueing, a browser tool that compares two EXPLAIN plans (parsers verified against live PostgreSQL 14–18), JavaScript vs WebAssembly (scalar and SIMD) image filters with bit-identical output and an in-browser benchmark, a pandas library for Russian tabular data (encoding detection, 1C bank files, validators cross-checked against the TypeScript implementation), a double-entry ledger whose invariants live in the database, a PostgreSQL job queue in Go (`SKIP LOCKED`, leases), a Redis-compatible server verified with the real `redis-cli`, and a zero-dependency Russian-locale toolkit published on npm as `@oleg4311/ru-kit`.
+
+Also here: hackathon prototypes (including a prize-winning TenderHack Samara 2025 project where I was team captain) and earlier learning and test-task projects, tidied up with tests and documented limitations.
