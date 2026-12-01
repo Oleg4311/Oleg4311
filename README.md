@@ -41,6 +41,7 @@
 | [ShelfVision](https://github.com/Oleg4311/shelfvision) | Lenta Tech Life Hack. Распознавание ценников на видео полок и выгрузка в CSV и XLSX; веса модели в репозиторий не входят | React, FastAPI, YOLO11, OCR | [открыть](https://kamarello-hack.vercel.app) |
 | [Проверка автомобилей](https://github.com/Oleg4311/car-damage-check) | Хакатон, июнь 2025. Поиск деталей и повреждений по фото; без весов модели работает демо на ручной разметке | FastAPI, PyTorch, React | — |
 | [Проверка котировочных сессий](https://github.com/Oleg4311/quotation-session-check) | Хакатон, ноябрь 2024. Разбор страницы Портала поставщиков и передача данных в сервис проверок | NestJS, React | — |
+| [Характеристики товара по названию](https://github.com/Oleg4311/product-description-generator) | Хакатон, апрель 2024. Определение категории и сбор характеристик товара; демо на синтетических данных | ASP.NET Core, React | — |
 
 ## Ранние, учебные и тестовые проекты
 
@@ -65,6 +66,8 @@
 | [Фильтр матрицы](https://github.com/Oleg4311/matrix-filter-react) | Матрица чисел с фильтром по знаку | React | — |
 | [Анализ матрицы](https://github.com/Oleg4311/matrix-inspector) | Консольная утилита | Node.js | — |
 | [Таблица пользователей](https://github.com/Oleg4311/vue-user-table) | Таблица с формой добавления | Vue 2 | — |
+| [Избранные вечеринки](https://github.com/Oleg4311/party-favorites-express) | Список вечеринок с регистрацией и избранным | Express, React SSR, PostgreSQL | — |
+| [Лента постов с лайками](https://github.com/Oleg4311/posts-feed-likes) | Совместный учебный проект: посты, авторизация, лайки | Express, React SSR, PostgreSQL | — |
 
 ---
 
