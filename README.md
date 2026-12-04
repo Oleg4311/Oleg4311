@@ -29,6 +29,7 @@
 | [lang-to-wasm](https://github.com/Oleg4311/lang-to-wasm) | Компилятор маленького языка в WebAssembly без библиотек: свой бинарный кодировщик, оптимизатор, сверка с интерпретатором на случайных программах | TypeScript, WebAssembly | [демо](https://oleg4311.github.io/lang-to-wasm/) |
 | [photo-recovery](https://github.com/Oleg4311/photo-recovery) | Восстановление удалённых фото из образов дисков | Python | — |
 | [ai-media-telegram-bot](https://github.com/Oleg4311/ai-media-telegram-bot) | Telegram-бот для генерации изображений и видео | NestJS, PostgreSQL, Redis | — |
+| [assortment-ai](https://github.com/Oleg4311/assortment-ai) | Оценка закупок 3D-печатных товаров: экономика единицы, рыночные данные и разбор языковой моделью; демо статическое | NestJS, React, PostgreSQL | [демо](https://oleg4311.github.io/assortment-ai/) |
 
 ## Хакатоны
 
