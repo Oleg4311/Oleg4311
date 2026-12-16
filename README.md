@@ -30,6 +30,7 @@
 | [photo-recovery](https://github.com/Oleg4311/photo-recovery) | Восстановление удалённых фото из образов дисков | Python | — |
 | [ai-media-telegram-bot](https://github.com/Oleg4311/ai-media-telegram-bot) | Telegram-бот для генерации изображений и видео | NestJS, PostgreSQL, Redis | — |
 | [assortment-ai](https://github.com/Oleg4311/assortment-ai) | Оценка закупок 3D-печатных товаров: экономика единицы, рыночные данные и разбор языковой моделью; демо статическое | NestJS, React, PostgreSQL | [демо](https://oleg4311.github.io/assortment-ai/) |
+| [wallet-graphql](https://github.com/Oleg4311/wallet-graphql) | Кошелёк с несколькими валютами: точные суммы, идемпотентные операции, конкурентные списания через две реплики; проверено на настоящей PostgreSQL | NestJS, GraphQL, Prisma, PostgreSQL | — |
 
 ## Хакатоны
 
